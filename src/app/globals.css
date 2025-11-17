@@ -24,3 +24,12 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+.box{
+  @apply w-24 h-24 bg-blue-500 flex justify-center items-center;
+}
+
+.box1{
+  @apply w-24 h-24 bg-red-400 flex justify-center items-center;
+}
